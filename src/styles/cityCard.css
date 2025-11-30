@@ -1,0 +1,55 @@
+.city-card {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  padding: 16px;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  background: #f1f1f1;
+  cursor: pointer;
+  align-items: center;
+}
+
+.city-left {
+  display: flex;
+  flex-direction: column;
+}
+
+.city-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.city-high-low {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.city-time {
+  font-size: 12px;
+  color: #555;
+}
+
+.city-condition {
+  font-size: 14px;
+  color: #333;
+}
+
+.city-temp {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.favorite-star {
+  font-size: 20px;
+  cursor: pointer;
+  margin-top: 4px;
+}
+
+.favorite-star.gold {
+  color: gold;
+}
+
+.favorite-star.grey {
+  color: #aaa;
+}

@@ -1,0 +1,23 @@
+.header {
+  display: flex;
+  flex-wrap: wrap;
+}
+div h1 {
+  flex: 100%;
+  text-align: center;
+  width: 100px;
+  padding: 10px;
+  font-size: 3rem;
+  color: aliceblue;
+}
+.switcher {
+  margin-right: 20px;
+  margin-left: auto;
+}
+.form {
+  text-align: center;
+  flex: 100%;
+}
+.city-cards {
+  padding: 20px;
+}
